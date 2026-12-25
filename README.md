@@ -15,9 +15,8 @@ The project implements a notes management system with CRUD operations, input val
 - Reactive state management using AsyncNotifier.
 - Automated testing with isolated in-memory databases.
 
-## Technology Stack
+## Stack
 
-| Technology | Purpose |
 | Flutter | Application framework |
 | Dart | Programming language |
 | Riverpod | State management and dependency injection |
