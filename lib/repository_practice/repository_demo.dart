@@ -10,9 +10,9 @@ Future<void> main() async {
   final repository = NoteRepository(database);
   final service = NoteService(repository);
 
-  debugPrint(service.createNote(Note(id: 1, title: "Test")).toString());
-  debugPrint(service.createNote(Note(id: 2, title: "")).toString());
-  debugPrint(service.createNote(Note(id: 3, title: "   ")).toString());
+  debugPrint((await service.createNote(Note(id: 1, title: "Test"))).toString());
+  debugPrint((await service.createNote(Note(id: 2, title: ""))).toString());
+  debugPrint((await service.createNote(Note(id: 3, title: "   "))).toString());
 
   final notes = await repository.getAll();
 
